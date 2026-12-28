@@ -76,3 +76,6 @@ native Excel. They are not a clean-clone test suite. Missing research artifacts
 are distinct from provider or accounting failures. The status document records
 the real-case checks performed and known limits.
 
+## Make a change
+
+`main` is the finished version. Make changes on a branch and open a pull request.
